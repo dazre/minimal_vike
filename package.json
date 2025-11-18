@@ -1,0 +1,20 @@
+{
+	"scripts": {
+		"dev": "vike dev",
+		"build": "vike build"
+	},
+	"dependencies": {
+		"@vitejs/plugin-react": "^4.7.0",
+		"prop-types": "^15.8.1",
+		"react": "19.2.0",
+		"react-dom": "19.2.0",
+		"vike": "0.4.246",
+		"vike-react": "0.6.13",
+		"vite": "^6.0.5",
+		"dotenv": "^17.2.3"
+	},
+	"devDependencies": {
+		"bootstrap": "5.3.8"
+	},
+	"type": "module"
+}
